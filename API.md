@@ -2,6 +2,7 @@
 ## USER
 ### Register
 Register new user with mobile phone number, to complete the process you need to call Verify API
+You can try to login and send SMS 1 time in 5 minutes, 3 times in a day.
 ```file
 API: https://api.cafeca.cc/api/v1/register
 METHOD: POST
@@ -18,7 +19,8 @@ SUCCESS:
   {
     "success": true,
     "data": {
-      "UID": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab"
+      "UID": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "next": 1564828222214
     }
   }
 
@@ -32,15 +34,55 @@ ERROR: Invalid mobile country code / mobile number
 ERROR: Try too many times
   {
     "success": false,
-    "code": "00000002"
+    "code": "00000002",
+    "message": "Try too many times, please retry after 472 seconds"
+  }
+```
+
+### Login
+Login with mobile phone number, to complete the process you need to call Verify API.  
+You can try to login and send SMS 1 time in 5 minutes, 3 times in a day.
+```file
+API: https://api.cafeca.cc/api/v1/login
+METHOD: POST
+HEADER: 
+  Content-Type: application/json
+
+BODY:
+  {
+    "mcc": "+886",
+    "mobile": "0987654321"
+  }
+
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "UID": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "next": 1564828222214
+    }
+  }
+
+ERROR: Invalid mobile country code / mobile number
+  {
+    "success": false,
+    "code": "00000001",
+    "message": "Invalid mobile country code / mobile number"
+  }
+
+ERROR: Try too many times
+  {
+    "success": false,
+    "code": "00000002",
+    "message": "Try too many times, please retry after 472 seconds"
   }
 ```
 
 ### Verify
 Enter the verification number in SMS message and get the access token
 ```file
-API: https://api.cafeca.cc/api/v1/user/:UID/verify/:code
-METHOD: POST
+API: https://api.cafeca.cc/api/v1/token/:UID/:code
+METHOD: GET
 HEADER: -
 BODY: -
 SUCCESS:
@@ -52,14 +94,11 @@ SUCCESS:
     }
   }
 
-ERROR:
-```
-
-### Login
-Login with mobile phone number, to complete the process you need to call Verify API
-```file
-API: https://api.cafeca.cc/api/v1/login
-METHOD: POST
+ERROR: Invalid Code
+  {
+    "success": false,
+    "code": "00000003"
+  }
 ```
 
 ### Logout
@@ -74,6 +113,8 @@ Check if an API token is valid
 ```file
 API: https://api.cafeca.cc/api/v1/token/verify
 METHOD: POST
+HEADER:
+  Token: 
 ```
 
 ### Renew Token
