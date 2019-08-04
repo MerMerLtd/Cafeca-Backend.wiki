@@ -94,10 +94,11 @@ SUCCESS:
     }
   }
 
-ERROR: Invalid Code
+ERROR: Invalid code
   {
     "success": false,
-    "code": "00000003"
+    "code": "00000003",
+    "message": "Invalid code"
   }
 ```
 
@@ -106,6 +107,14 @@ Destroy access token
 ```file
 API: https://api.cafeca.cc/api/v1/logout
 METHOD: GET
+HEADER:
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": {}
+  }
 ```
 
 ### Check Token
@@ -114,7 +123,20 @@ Check if an API token is valid
 API: https://api.cafeca.cc/api/v1/token/verify
 METHOD: POST
 HEADER:
-  Token: 
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS: 
+  {
+    "success": true,
+    "data": {}
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token"
+  }
 ```
 
 ### Renew Token
