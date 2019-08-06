@@ -457,7 +457,7 @@ HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY:
   {
-    to: "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab"
+    to: "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab"  // UID
   }
 
 ERROR: Unknown exception
@@ -497,12 +497,43 @@ METHOD: POST
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY:
+  {
+    "detail": "中杯:冰:無糖:少冰:加仙草"
+  }
+
+SUCCESS:
+  {
+    "success": true,
+    "data": {}
+  }
 
 ERROR: Unknown exception
   {
     "success": false,
     "code": "00000000",
     "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+
+ERROR: Unusable card
+  {
+    "success": false,
+    "code": "00000007",
+    "message": "Unusable card, you do not have this card"
   }
 ```
 
@@ -514,11 +545,137 @@ METHOD: POST
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": {}
+  }
 
 ERROR: Unknown exception
   {
     "success": false,
     "code": "00000000",
     "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+
+ERROR: Unusable card
+  {
+    "success": false,
+    "code": "00000007",
+    "message": "Unusable card, you do not have this card"
+  }
+```
+
+## BUSINESS OPERATING
+### Business Today
+Get the business data of today
+```file
+API: https://api.cafeca.cc/api/v1/business/today
+METHOD: GET
+HEADER:
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+```
+
+### Business This Month
+Get the business data of this month
+```file
+API: https://api.cafeca.cc/api/v1/business/month
+METHOD: GET
+HEADER:
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+```
+
+### Business Growth
+Get the business growth data
+```file
+API: https://api.cafeca.cc/api/v1/business/today
+METHOD: GET
+HEADER:
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS: {
+  "success": true,
+  "data": {
+  }
+}
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
   }
 ```
