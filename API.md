@@ -1,4 +1,13 @@
 # API List
+- [USER: Register](#register)
+- [USER: Login](#login)
+- [USER: Verify](#verify)
+- [USER: Logout](#logout)
+- [USER: Check Token](#check-token)
+- [USER: Renew Token](#renew-token)
+- [USER: Get Profile](#get-profile)
+- [USER: Update Profile](#update-profile)
+- [USER: Checkin](#checkin)
 ## USER
 ### Register
 Register new user with mobile phone number, to complete the process you need to call Verify API
