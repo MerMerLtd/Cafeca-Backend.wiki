@@ -172,6 +172,13 @@ ERROR: Invalid token
     "code": "00000004",
     "message": "Invalid token"
   }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired"
+  }
 ```
 
 ### Renew Token
@@ -206,7 +213,7 @@ ERROR: Unknown exception
 ERROR: Invalid token / secret
   {
     "success": false,
-    "code": "00000005",
+    "code": "00000006",
     "message": "Invalid token / secret"
   }
 ```
@@ -235,6 +242,20 @@ ERROR: Unknown exception
     "code": "00000000",
     "message": "Unknown exception"
   }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
 ```
 
 ### Update Profile
@@ -252,6 +273,20 @@ ERROR: Unknown exception
     "code": "00000000",
     "message": "Unknown exception"
   }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
 ```
 
 ### Checkin
@@ -268,6 +303,20 @@ ERROR: Unknown exception
     "success": false,
     "code": "00000000",
     "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
   }
 ```
 
@@ -287,6 +336,20 @@ ERROR: Unknown exception
     "code": "00000000",
     "message": "Unknown exception"
   }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
 ```
 
 ### Remove Credit Card
@@ -304,6 +367,20 @@ ERROR: Unknown exception
     "code": "00000000",
     "message": "Unknown exception"
   }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
 ```
 
 ### List Card
@@ -314,12 +391,59 @@ METHOD: GET
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
 
 ERROR: Unknown exception
   {
     "success": false,
     "code": "00000000",
     "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+```
+
+### List Given Card
+List all cards given to you, they maybe taken, returned or pending
+```file
+API: https://api.cafeca.cc/api/v1/user/given
+METHOD: GET
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
   }
 ```
 
@@ -331,12 +455,37 @@ METHOD: POST
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY:
+  {
+    to: "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab"
+  }
 
 ERROR: Unknown exception
   {
     "success": false,
     "code": "00000000",
     "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+
+ERROR: Unusable card
+  {
+    "success": false,
+    "code": "00000007",
+    "message": "Unusable card, you do not have this card"
   }
 ```
 
