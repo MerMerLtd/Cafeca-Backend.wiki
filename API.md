@@ -26,7 +26,7 @@ SUCCESS:
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -72,7 +72,7 @@ SUCCESS:
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -104,13 +104,13 @@ SUCCESS:
     "success": true,
     "data": {
       "token": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-      "tokenSecret": "a70fda6bf6605269"
+      "secret": "a70fda6bf6605269"
     }
   }
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -139,7 +139,7 @@ SUCCESS:
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -161,7 +161,7 @@ SUCCESS:
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -172,13 +172,6 @@ ERROR: Invalid token
     "code": "00000004",
     "message": "Invalid token"
   }
-
-ERROR: Token expire
-  {
-    "success": false,
-    "code": "00000005",
-    "message": "Token expire"
-  }
 ```
 
 ### Renew Token
@@ -186,35 +179,35 @@ Renew Token with token and token secret
 ```file
 API: https://api.cafeca.cc/api/v1/token/renew
 METHOD: POST
-HEADER: 
-  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+HEADER:
   Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY:
   {
-    "tokenSecret": "a70fda6bf6605269"
+    "secret": "a70fda6bf6605269"
   }
 
 SUCCESS:
   {
     "success": true,
     "data": {
-      "token": "e2e8c9dd31582f3d2b84c2ee12f467ddaaa0eba4",
-      "tokenSecret": "2781478c7c8dc0c5"
+      "token": "7e240de74fb1ed08fa08d38063f6a6a91462a815",
+      "secret": "5cb138284d431abd"
     }
   }
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
 
-ERROR: Invalid token / tokenSecret
+ERROR: Invalid token / secret
   {
     "success": false,
-    "code": "00000006",
-    "message": "Invalid token / tokenSecret"
+    "code": "00000005",
+    "message": "Invalid token / secret"
   }
 ```
 
@@ -223,10 +216,22 @@ Get user profile
 ```file
 API: https://api.cafeca.cc/api/v1/user/profile
 METHOD: GET
+HEADER:
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "UID": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "mcc": "+886",
+      "mobile": "0987654321"
+    }
+  }
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -237,10 +242,13 @@ Update user profile
 ```file
 API: https://api.cafeca.cc/api/v1/user/profile
 METHOD: PUT
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -251,10 +259,13 @@ User checkin and earn reward
 ```file
 API: https://api.cafeca.cc/api/v1/user/checkin
 METHOD: POST
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -266,11 +277,13 @@ Add a credit card to user account
 ```file
 API: https://api.cafeca.cc/api/v1/user/credit
 METHOD: POST
-
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -281,10 +294,13 @@ Remove a credit card from user account
 ```file
 API: https://api.cafeca.cc/api/v1/user/credit/:CCID
 METHOD: DELETE
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -295,21 +311,16 @@ List all cards own by current user
 ```file
 API: https://api.cafeca.cc/api/v1/user/card
 METHOD: GET
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
-
-### List Unused Card
-
-### List Used Card
-
-### Card Detail
-
-### Card Location
 ```
 
 ### Give Card
@@ -317,10 +328,13 @@ Give a card to another user, to complete the process another user need to call R
 ```file
 API: https://api.cafeca.cc/api/v1/user/card/:CAID/give
 METHOD: POST
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -331,10 +345,13 @@ Take a card and write a receipt
 ```file
 API: https://api.cafeca.cc/api/v1/user/card/:CAID/take
 METHOD: POST
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
@@ -345,14 +362,14 @@ Return a card if you do not want this
 ```file
 API: https://api.cafeca.cc/api/v1/user/card/:CAID/return
 METHOD: POST
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 
 ERROR: Unknown exception
   {
-    "success: false,
+    "success": false,
     "code": "00000000",
     "message": "Unknown exception"
   }
 ```
-
-## OPERATING
-###
