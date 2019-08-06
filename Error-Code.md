@@ -6,7 +6,7 @@
 - 00000004: Invalid token
 - 00000005: Token expired
 - 00000006: Invalid token / tokenSecret
-- 00000007: 
+- 00000007: Unusable card
 - 00000008: 
 - 00000009: 
 - 00000010: 
