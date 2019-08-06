@@ -1,10 +1,11 @@
 # Error Code
+- 00000000: Unknown exception
 - 00000001: Invalid mobile country code / mobile number
 - 00000002: Try too many times
 - 00000003: Invalid code
 - 00000004: Invalid token
-- 00000005: 
-- 00000006: 
+- 00000005: Token expired
+- 00000006: Invalid token / tokenSecret
 - 00000007: 
 - 00000008: 
 - 00000009: 
