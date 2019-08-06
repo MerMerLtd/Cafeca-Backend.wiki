@@ -392,6 +392,19 @@ HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": [
+      {
+        "name": "ITEM",
+        "image": "",
+        "from": "",
+        "used": false,
+        "stamp": ""
+      }
+    ]
+  }
 
 ERROR: Unknown exception
   {
@@ -445,6 +458,24 @@ ERROR: Token expired
     "code": "00000005",
     "message": "Token expired, please renew token"
   }
+```
+
+### Read Card
+Get the information of a card
+```file
+API: https://api.cafeca.cc/api/v1/user/card/:CAID
+METHOD: GET
+HEADER:
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+
+### Find Service Counter
+Get the service counters list of a card
+```file
+API: https://api.cafeca.cc/api/v1/user/card/:CAID/servicecounters
+METHOD: GET
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 ```
 
 ### Give Card
