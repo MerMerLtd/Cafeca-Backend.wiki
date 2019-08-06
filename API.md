@@ -267,6 +267,7 @@ Add a credit card to user account
 API: https://api.cafeca.cc/api/v1/user/credit
 METHOD: POST
 
+
 ERROR: Unknown exception
   {
     "success: false,
