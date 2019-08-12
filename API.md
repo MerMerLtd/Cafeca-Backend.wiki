@@ -18,7 +18,7 @@
   - [Give Card](#give-card)
   - [Take Card](#take-card)
   - [Return Card](#return-card)
-- BUSINESS OPERATING
+- BUSINESS
   - [Business Today](#business-today)
   - [Business This Month](#business-this-month)
   - [Business Growth](#business-growth)
