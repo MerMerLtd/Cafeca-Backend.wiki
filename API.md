@@ -640,7 +640,7 @@ ERROR: Unusable card
 ### Business Today
 Get the business data of today
 ```file
-API: https://api.cafeca.cc/api/v1/business/today
+API: https://api.cafeca.cc/api/v1/business/daily
 METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
@@ -671,7 +671,7 @@ ERROR: Token expired
 ### Business This Month
 Get the business data of this month
 ```file
-API: https://api.cafeca.cc/api/v1/business/month
+API: https://api.cafeca.cc/api/v1/business/monthly
 METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
