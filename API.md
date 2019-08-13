@@ -19,8 +19,8 @@
   - [Take Card](#take-card)
   - [Return Card](#return-card)
 - BUSINESS
-  - [Daily Summary](#business-today)
-  - [Monthly Summary](#business-this-month)
+  - [Daily Summary](#daily-summary)
+  - [Monthly Summary](#monthly-summary)
   - [Business Growth](#business-growth)
 
 ## USER
@@ -637,7 +637,7 @@ ERROR: Unusable card
 ```
 
 ## BUSINESS OPERATING
-### Business Today
+### Daily Summary
 Get the business data of today
 ```file
 API: https://api.cafeca.cc/api/v1/business/daily
@@ -668,7 +668,7 @@ ERROR: Token expired
   }
 ```
 
-### Business This Month
+### Monthly Summary
 Get the business data of this month
 ```file
 API: https://api.cafeca.cc/api/v1/business/monthly
