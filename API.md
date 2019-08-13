@@ -19,8 +19,8 @@
   - [Take Card](#take-card)
   - [Return Card](#return-card)
 - BUSINESS
-  - [Business Today](#business-today)
-  - [Business This Month](#business-this-month)
+  - [Daily Summary](#business-today)
+  - [Monthly Summary](#business-this-month)
   - [Business Growth](#business-growth)
 
 ## USER
