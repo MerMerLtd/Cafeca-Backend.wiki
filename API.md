@@ -702,7 +702,7 @@ ERROR: Token expired
 ### Business Growth
 Get the business growth data
 ```file
-API: https://api.cafeca.cc/api/v1/business/today
+API: https://api.cafeca.cc/api/v1/business/growth
 METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
