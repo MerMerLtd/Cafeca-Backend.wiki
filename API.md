@@ -293,11 +293,7 @@ HEADER:
 SUCCESS:
   {
     "success": true,
-    "data": {
-      "UID": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-      "mcc": "+886",
-      "mobile": "0943218765"
-    }
+    "data": {}
   }
 ERROR: Unknown exception
   {
