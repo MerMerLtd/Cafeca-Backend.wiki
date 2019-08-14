@@ -525,6 +525,8 @@ API: https://api.cafeca.cc/api/v1/user/card/:CAID
 METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+```
 
 ### Find Service Counter
 Get the service counters list of a card
@@ -534,6 +536,7 @@ METHOD: GET
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
 ```
 
 ### Give Card
