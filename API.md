@@ -564,6 +564,39 @@ METHOD: GET
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": [
+      {
+        "DID":"bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+        "name": "Emily's iPhone",
+        "image": "",
+      }
+    ]
+  }
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
 ```
 
 ### Give Card
