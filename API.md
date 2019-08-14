@@ -756,6 +756,7 @@ SUCCESS:
         {
           "item": "Latte",
           "price": 160,
+          "exchange": 46,
         }
       ],
     }
@@ -800,6 +801,7 @@ SUCCESS:
         {
           "item": "Latte",
           "price": 160,
+          "exchange": 46,
         }
       ],
     }
