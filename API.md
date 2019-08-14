@@ -684,8 +684,8 @@ SUCCESS:
   {
     "success": true,
     "data": {
-      "exchanges":"46",
-      "amount":"7680",
+     "exchanges": 46,
+      "amount": 7680,
     "details":
       {
          "latte": 32,
@@ -727,8 +727,8 @@ SUCCESS:
   {
     "success": true,
     "data": {
-      "exchanges":"46",
-      "amount":"7680",
+     "exchanges": 46,
+      "amount": 7680,
     "details":
       {
          "latte": 32,
