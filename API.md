@@ -684,9 +684,9 @@ SUCCESS:
   {
     "success": true,
     "data": {
-      "今日兌換次數":"46",
-      "今日兌換金額":"7680",
-    "兌換明細":
+      "exchanges":"46",
+      "amount":"7680",
+    "details":
       {
          "latte": 32,
          "cappuccino":14,
@@ -727,9 +727,9 @@ SUCCESS:
   {
     "success": true,
     "data": {
-      "8月兌換次數":"46",
-      "8月換金額":"7680",
-    "兌換明細":
+      "exchanges":"46",
+      "amount":"7680",
+    "details":
       {
          "latte": 32,
          "cappuccino":14,
