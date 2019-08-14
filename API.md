@@ -521,6 +521,39 @@ API: https://api.cafeca.cc/api/v1/user/card/:CAID
 METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "name": "ITEM",
+      "image": "",
+      "from": "",
+      "used": false,
+      "stamp": ""
+     }
+  }
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
 ```
 
 ### Find Service Counter
