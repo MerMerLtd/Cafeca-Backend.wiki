@@ -727,7 +727,19 @@ METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY: -
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "8月兌換次數":"46",
+      "8月換金額":"7680",
+    "兌換明細":
+      {
+         "latte": 32,
+         "cappuccino":14,
+      },
+    }
+  }
 ERROR: Unknown exception
   {
     "success": false,
