@@ -752,11 +752,12 @@ SUCCESS:
     "data": {
      "exchanges": 46,
       "amount": 7680,
-    "details":
-      {
-         "latte": 32,
-         "cappuccino":14,
-      },
+    "details":[
+        {
+          "item": "Latte",
+          "price": 160,
+        }
+      ],
     }
   }
 ERROR: Unknown exception
@@ -795,11 +796,12 @@ SUCCESS:
     "data": {
      "exchanges": 46,
       "amount": 7680,
-    "details":
-      {
-         "latte": 32,
-         "cappuccino":14,
-      },
+    "details":[
+        {
+          "item": "Latte",
+          "price": 160,
+        }
+      ],
     }
   }
 ERROR: Unknown exception
