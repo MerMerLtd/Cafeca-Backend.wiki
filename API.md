@@ -525,7 +525,6 @@ API: https://api.cafeca.cc/api/v1/user/card/:CAID
 METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
-BODY: -
 ```
 
 ### Find Service Counter
@@ -536,7 +535,6 @@ METHOD: GET
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
-BODY: -
 ```
 
 ### Give Card
@@ -551,7 +549,11 @@ BODY:
   {
     to: "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab"  // UID
   }
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {}
+  }
 ERROR: Unknown exception
   {
     "success": false,
@@ -682,7 +684,19 @@ METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY: -
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "今日兌換次數":"46",
+      "今日兌換金額":"7680",
+    "兌換明細":
+      {
+         "latte": 32,
+         "cappuccino":14,
+      },
+    }
+  }
 ERROR: Unknown exception
   {
     "success": false,
