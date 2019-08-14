@@ -290,7 +290,15 @@ METHOD: PUT
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "UID": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "mcc": "+886",
+      "mobile": "0943218765"
+    }
+  }
 ERROR: Unknown exception
   {
     "success": false,
@@ -321,7 +329,11 @@ METHOD: POST
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {}
+  }
 ERROR: Unknown exception
   {
     "success": false,
@@ -353,7 +365,13 @@ METHOD: POST
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {
+      "CCID": "9f3907175f54f5a571ba6",
+    }
+  }
 ERROR: Unknown exception
   {
     "success": false,
@@ -384,7 +402,11 @@ METHOD: DELETE
 HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
-
+SUCCESS:
+  {
+    "success": true,
+    "data": {}
+  }
 ERROR: Unknown exception
   {
     "success": false,
@@ -461,7 +483,19 @@ HEADER:
   Content-Type: application/json
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY: -
-
+SUCCESS:
+  {
+    "success": true,
+    "data": [
+      {
+        "name": "ITEM",
+        "image": "",
+        "from": "",
+        "used": false,
+        "stamp": ""
+      }
+    ]
+  }
 ERROR: Unknown exception
   {
     "success": false,
