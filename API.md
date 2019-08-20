@@ -570,7 +570,56 @@ SUCCESS:
     "success": true,
     "data": [
       {
-        "DID":"bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+        "SID":"49f3907175f54f5a571ba6",
+        "name": "Emily Cafe",
+        "image": "",
+        "formatted_address" : "",
+        "geometry" : {
+          "location" : {
+            "lat" : 40.714232,
+            "lng" : -73.9612889
+          },
+        },
+      },
+    ]
+  }
+
+ERROR: Unknown exception
+  {
+    "success": false,
+    "code": "00000000",
+    "message": "Unknown exception"
+  }
+
+ERROR: Invalid token
+  {
+    "success": false,
+    "code": "00000004",
+    "message": "Invalid token, please login first"
+  }
+
+ERROR: Token expired
+  {
+    "success": false,
+    "code": "00000005",
+    "message": "Token expired, please renew token"
+  }
+```
+### Find Nearby Users
+find those users who are close to you
+```file
+API: https://api.cafeca.cc/api/v1/user?latlng=40.714224,-73.961452
+METHOD: GET
+HEADER:
+  Content-Type: application/json
+  Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
+BODY: -
+SUCCESS:
+  {
+    "success": true,
+    "data": [
+      {
+        "UID":"bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
         "name": "Emily's iPhone",
         "image": "",
       }
@@ -598,7 +647,6 @@ ERROR: Token expired
     "message": "Token expired, please renew token"
   }
 ```
-
 ### Give Card
 Give a card to another user, to complete the process another user need to call Receive Card or Return Card API
 ```file
