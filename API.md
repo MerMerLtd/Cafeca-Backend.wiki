@@ -24,7 +24,7 @@
   - [Business Growth](#business-growth)
 - FIND
   - [Find Service Counter](#find-service-counter)
-  - [Find Nearby User](#find-nearby-user)
+  - [Find Nearby User](#find-nearby-users)
 
 ## USER
 ### Register
