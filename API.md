@@ -488,11 +488,13 @@ SUCCESS:
     "success": true,
     "data": [
       {
-        "name": "ITEM",
-        "image": "",
-        "from": "",
-        "used": false,
-        "stamp": ""
+        "cardId": "amsdklmfe232smmdlsd",
+        "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+        "time": "2019-09-03",
+        "title": "",
+        "imageUrl": "",
+        "price": 180,
+        "details": ["中杯", "無糖", "少冰", "加仙草"]
       }
     ]
   }
