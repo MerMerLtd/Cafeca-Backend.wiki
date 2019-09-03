@@ -19,6 +19,7 @@
   - [Take Card](#take-card)
   - [Return Card](#return-card)
 - BUSINESS
+  - [Get Consumer Profile](#get-consumer-profile)
   - [Daily Summary](#daily-summary)
   - [Monthly Summary](#monthly-summary)
   - [Business Growth](#business-growth)
