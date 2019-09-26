@@ -530,64 +530,75 @@ HEADER:
 BODY: -
 SUCCESS:
   {
-    "success": true,
-    "data": [
-       {
-         "cardId": "amsdklmfe232smmdlsd",
-         "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-         "time": "2019-09-03",
-         "title": "item1",
-         "imageUrl": "",
-         "price": 180,
-         "details": ["中杯", "無糖", "少冰", "加仙草"]
-       },
-       {
-         "cardId": "amsdklmfe232smmdlsd",
-         "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-         "time": "2019-09-03",
-         "title": "item2",
-         "imageUrl": "",
-         "price": 120,
-         "details": ["中杯", "無糖", "少冰", "加仙草"]
-      },
-      {
-        "cardId": "amsdklmfe232smmdlsd",
-        "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-        "time": "2019-09-06",
-        "title": "item3",
-        "imageUrl": "",
-        "price": 210,
-        "details": ["中杯", "無糖", "少冰", "加仙草"]
-      },
-      {
-        "cardId": "amsdklmfe232smmdlsd",
-        "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-        "time": "2019-09-03",
-        "title": "item4",
-        "imageUrl": "",
-        "price": 160,
-        "details": ["中杯", "無糖", "少冰", "加仙草"]
-      },
-      {
-        "cardId": "amsdklmfe232smmdlsd",
-        "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-        "time": "2019-09-03",
-        "title": "item5",
-        "imageUrl": "",
-        "price": 280,
-        "details": ["中杯", "無糖", "少冰", "加仙草"]
-      },
-      {
-        "cardId": "amsdklmfe232smmdlsd",
-        "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
-        "time": "2019-09-03",
-        "title": "item1",
-        "imageUrl": "",
-        "price": 180,
-        "details": ["中杯", "無糖", "少冰", "加仙草"]
-      }
-    ]
-  }
+  "success": true,
+  "data": [{
+      "cardId": "amsdklmfe232smmdlsd",
+      "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "time": "2019-09-03",
+      "title": "item1",
+      "imageUrl": "",
+      "price": 180,
+      "discountPercentage": 1,
+      "discountAmount": 0,
+      "details": ["中杯", "無糖", "少冰", "加仙草"]
+    },
+    {
+      "cardId": "amsdklmfe232smmdlsd",
+      "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "time": "2019-09-03",
+      "title": "item2",
+      "imageUrl": "",
+      "price": 120,
+      "discountPercentage": 1,
+      "discountAmount": 0,
+      "details": ["中杯", "無糖", "少冰", "加仙草"]
+    },
+    {
+      "cardId": "amsdklmfe232smmdlsd",
+      "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "time": "2019-09-06",
+      "title": "item3",
+      "imageUrl": "",
+      "price": 210,
+      "discountPercentage": 1,
+      "discountAmount": 0,
+      "details": ["中杯", "無糖", "少冰", "加仙草"]
+    },
+    {
+      "cardId": "amsdklmfe232smmdlsd",
+      "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "time": "2019-09-03",
+      "title": "item1",
+      "imageUrl": "",
+      "price": 160,
+      "discountPercentage": 1,
+      "discountAmount": 0,
+      "details": ["中杯", "無糖", "少冰"]
+    },
+    {
+      "cardId": "amsdklmfe232smmdlsd",
+      "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "time": "2019-09-03",
+      "title": "item2",
+      "imageUrl": "",
+      "price": 280,
+      "discountPercentage": 1,
+      "discountAmount": 0,
+      "details": ["大杯", "無糖", "少冰", "加仙草"]
+    },
+    {
+      "cardId": "amsdklmfe232smmdlsd",
+      "from": "bd5e5eb049f3907175f54f5a571ba6b9fdea36ab",
+      "time": "2019-09-03",
+      "title": "item1",
+      "imageUrl": "",
+      "price": 180,
+      "discountPercentage": 1,
+      "discountAmount": 0,
+      "details": ["中杯", "無糖", "少冰", "加仙草"]
+    }
+  ]
+}
 ERROR: Unknown exception
   {
     "success": false,
@@ -890,8 +901,7 @@ METHOD: GET
 HEADER:
   Token: bd5e5eb049f3907175f54f5a571ba6b9fdea36ab
 BODY: -
-SUCCESS:
-  {
+SUCCESS:{
     "success": true,
     "data": {
         "totalQuantity": 46,
@@ -899,36 +909,43 @@ SUCCESS:
         "details": [{
                 "title": "Cappuccino",
                 "amount": 1980,
-                "quantity": 11, 
+                "quantity": 11,
+                "price": 180,
                 "priceAvg": 180,
-                "percentage" : 0.25482
+                "percentage": 0.25482
             },
             {
                 "title": "Espresso",
                 "amount": 1320,
                 "quantity": 11,
+                "price": 180,
                 "priceAvg": 120,
-                "percentage" : 0.16988
+                "percentage": 0.16988
             },
             {
                 "title": "Macchiato",
                 "amount": 1260,
                 "quantity": 6,
+                "price": 210,
                 "priceAvg": 210,
-                "percentage" : 0.16216
+                "percentage": 0.16216
             },
             {
                 "title": "Café Latte",
                 "amount": 2560,
                 "quantity": 16,
+                "price": 180,
                 "priceAvg": 160,
-                "percentage" : 0.32947
+                "percentage": 0.32947
             }, {
                 "title": "Affogato",
                 "amount": 560,
                 "quantity": 2,
+                "price": 280,
                 "priceAvg": 280,
-                "percentage" : 0.07207
+                "discountPercentage": 1,
+                "discountAmount": 0,
+                "percentage": 0.07207
             }
         ]
     }
@@ -970,38 +987,48 @@ SUCCESS:
         "totalQuantity": 46,
         "totalAmount": 7770,
         "details": [{
+                "id": "",
                 "title": "Cappuccino",
                 "amount": 1980,
-                "quantity": 11, 
+                "quantity": 11,
+                "price": 180,
                 "priceAvg": 180,
-                "percentage" : 0.25482
+                "percentage": 0.25482
             },
             {
+                "id": "",
                 "title": "Espresso",
                 "amount": 1320,
                 "quantity": 11,
+                "price": 180,
                 "priceAvg": 120,
-                "percentage" : 0.16988
+                "percentage": 0.16988
             },
             {
+                "id": "",
                 "title": "Macchiato",
                 "amount": 1260,
                 "quantity": 6,
+                "price": 180,
                 "priceAvg": 210,
-                "percentage" : 0.16216
+                "percentage": 0.16216
             },
             {
+                "id": "",
                 "title": "Café Latte",
                 "amount": 2560,
                 "quantity": 16,
+                "price": 180,
                 "priceAvg": 160,
-                "percentage" : 0.32947
+                "percentage": 0.32947
             }, {
+                "id": "",
                 "title": "Affogato",
                 "amount": 560,
                 "quantity": 2,
+                "price": 280,
                 "priceAvg": 280,
-                "percentage" : 0.07207
+                "percentage": 0.07207
             }
         ]
     }
